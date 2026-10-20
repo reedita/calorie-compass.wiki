@@ -55,4 +55,4 @@ Food recognition, portion estimation, calorie values, and exercise-burn estimate
 
 ## Project Status
 
-Initial repository setup and project documentation are in progress. Update this section as features are implemented and tested.
+Initial repository setup and project documentation are in progress.
