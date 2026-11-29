@@ -35,8 +35,6 @@ Users add weight measurements and view historical progress.
 1. User opens the application.
 2. User registers or signs in.
 3. Registration information is validated.
-<img width="802" height="427" alt="DFD drawio" src="https://github.com/user-attachments/assets/3257f550-b345-4a2a-bc7f-bf37c97a77f6" />
-
 4. Email verification is completed when required.
 5. The user accesses their profile and application features.
 
@@ -82,12 +80,13 @@ The documented diagrams include:
 - User account.
 
 These diagrams describe state transitions, validation, successful operations, failures, and recovery paths.
-
+<img width="642" height="1062" alt="State-Diagram-food-diary drawio" src="https://github.com/user-attachments/assets/efd65202-9177-49bd-8934-f7b0057042ee" />
+<img width="567" height="867" alt="934047570_2170369607186581_4988488635360855803_n" src="https://github.com/user-attachments/assets/53be6101-59fc-41a4-a16c-3b3792396762" />
 ## 6. Data Flow Diagram
 
 The context-level DFD represents Calorie Compass as the main process.
-<img width="567" height="867" alt="934047570_2170369607186581_4988488635360855803_n" src="https://github.com/user-attachments/assets/53be6101-59fc-41a4-a16c-3b3792396762" />
-<img width="642" height="1062" alt="State-Diagram-food-diary drawio" src="https://github.com/user-attachments/assets/efd65202-9177-49bd-8934-f7b0057042ee" />
+
+<img width="802" height="427" alt="DFD drawio" src="https://github.com/user-attachments/assets/3257f550-b345-4a2a-bc7f-bf37c97a77f6" />
 
 
 ### External Entity: User
