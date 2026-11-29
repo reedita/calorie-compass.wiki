@@ -9,7 +9,7 @@ Calorie Compass is an academic web application intended to help users estimate t
 ## Project Objectives
 
 - Support food identification from photographs, with user confirmation.
-- Estimate calorie intake using food information and selected portions.
+- Estimate calorie intake using recognized food information and user-adjustable portions.
 - Maintain a personal food diary and daily calorie summary.
 - Estimate daily calorie targets using relevant profile information.
 - Record physical activity and weight history.
@@ -18,25 +18,30 @@ Calorie Compass is an academic web application intended to help users estimate t
 
 ## Project Scope
 
-The initial release prioritizes the essential calorie-tracking workflow and a feasible photo-assisted food-recognition feature.
+The application supports personal calorie tracking through food photo recognition, user-adjustable food information, calorie logging, activity tracking, and weight monitoring.
 
-Precise food-weight measurement from a single photograph, medical diagnosis, and professional medical recommendations are outside the initial scope.
+Precise food-weight measurement from a single photograph, medical diagnosis, and professional medical recommendations are outside the project's scope.
 
 ## Project Documentation
 
 - **Requirements:** See the Software Requirements Specification (SRS).
 - **System design:** See the use case, state, and data-flow diagrams and associated narratives.
 - **Architecture:** See the Architecture and Design page.
+- **Database:** See the Database Design page for the PostgreSQL schema and data relationships.
 - **Development:** See the Development Setup and Coding Guidelines pages.
-- **Testing:** See the Testing Guide.
+- **Testing:** See the Testing Guide for test procedures, results, and known limitations.
+- **User stories:** See the User Stories page for user goals and acceptance criteria.
 - **Progress:** See the Trello development board.
 
-## Planned Technology Stack
+## Technology Stack
 
-- Frontend: HTML, CSS, JavaScript
-- Backend: Node.js (subject to final confirmation)
-- Database: MySQL (subject to final confirmation)
-- Version control and code review: Git and GitHub
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** Node.js and Express
+- **Database:** Supabase PostgreSQL
+- **Food recognition and calorie estimation:** Google Gemini API
+- **Email services:** SMTP / Nodemailer
+- **Version control and code review:** Git and GitHub
+- **Deployment:** Vercel
 
 ## Development Rules
 
@@ -49,10 +54,12 @@ Precise food-weight measurement from a single photograph, medical diagnosis, and
 7. Test changes and update relevant documentation.
 8. Never commit credentials or API keys.
 
-## Important Limitation
+## Important Limitations
 
-Food recognition, portion estimation, calorie values, and exercise-burn estimates are approximate. The application is intended for educational and general wellness use, not as a substitute for professional medical guidance.
+Food recognition, portion estimation, calorie values, daily calorie targets, and exercise-burn estimates are approximate. Food results may require manual correction. The application is intended for educational and general wellness use, not as a substitute for professional medical guidance.
+
+Some features may have implementation or testing limitations. Refer to the Features and Limitations and Testing Guide pages for details.
 
 ## Project Status
 
-Initial repository setup and project documentation are in progress.
+The core application has been implemented and the project has undergone integration and database migration to Supabase PostgreSQL. Documentation, testing, and final verification reflect the team's completed work and remaining limitations.
