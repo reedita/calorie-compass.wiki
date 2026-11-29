@@ -86,6 +86,9 @@ These diagrams describe state transitions, validation, successful operations, fa
 ## 6. Data Flow Diagram
 
 The context-level DFD represents Calorie Compass as the main process.
+<img width="567" height="867" alt="934047570_2170369607186581_4988488635360855803_n" src="https://github.com/user-attachments/assets/53be6101-59fc-41a4-a16c-3b3792396762" />
+<img width="642" height="1062" alt="State-Diagram-food-diary drawio" src="https://github.com/user-attachments/assets/efd65202-9177-49bd-8934-f7b0057042ee" />
+
 
 ### External Entity: User
 Provides account/profile information, food photographs, meal confirmations, activity details, weight entries, and requests for summaries.
