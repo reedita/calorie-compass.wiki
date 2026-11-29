@@ -35,6 +35,8 @@ Users add weight measurements and view historical progress.
 1. User opens the application.
 2. User registers or signs in.
 3. Registration information is validated.
+<img width="802" height="427" alt="DFD drawio" src="https://github.com/user-attachments/assets/3257f550-b345-4a2a-bc7f-bf37c97a77f6" />
+
 4. Email verification is completed when required.
 5. The user accesses their profile and application features.
 
